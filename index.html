@@ -141,7 +141,7 @@ padding:0 5px;
 }
 
 .config-panel.abierto{
-max-height:400px;
+max-height:500px;
 opacity:1;
 padding:8px 5px 5px 5px;
 }
@@ -381,7 +381,7 @@ font-weight:700;
 color:#6b7280;
 }
 
-/* ESTILO HORIZONTAL (DONSOL) */
+/* ESTILO HORIZONTAL DONSOL */
 .content-horizontal-donsol{
 padding:12px 16px 16px;
 background:white;
@@ -491,20 +491,227 @@ color:#6b7280;
 
 .content-horizontal .arrow{
 font-size:28px;
-color:#D6E6A1;
 font-weight:700;
 }
 
 .content-horizontal .receive{
 font-size:28px;
 font-weight:900;
-color:#D6E6A1;
 }
 
 .content-horizontal .moneda-receive-h{
 font-size:18px;
 font-weight:700;
 color:#6b7280;
+}
+
+/* ======================================== */
+/* ESTILO PACEÑA */
+/* ======================================== */
+.content-horizontal-pacena{
+padding:14px 16px 16px;
+background:white;
+display:grid;
+grid-template-columns: 1fr auto 1fr;
+align-items:center;
+gap:6px;
+text-align:center;
+}
+
+.content-horizontal-pacena .tc-row{
+grid-column: 1 / -1;
+text-align:center;
+margin-bottom:2px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.content-horizontal-pacena .tc-row .tc-value{
+font-size:26px;
+font-weight:900;
+color:#000000;
+line-height:1.2;
+}
+
+.content-horizontal-pacena .tc-row .tc-label{
+font-size:10px;
+text-transform:uppercase;
+color:#6b7280;
+font-weight:600;
+letter-spacing:0.5px;
+margin-top:1px;
+}
+
+.content-horizontal-pacena .col{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.content-horizontal-pacena .label{
+font-size:12px;
+text-transform:uppercase;
+color:#6b7280;
+font-weight:700;
+letter-spacing:1px;
+margin-bottom:3px;
+}
+
+.content-horizontal-pacena .valor{
+display:flex;
+align-items:center;
+gap:4px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.content-horizontal-pacena .send{
+font-size:28px;
+font-weight:900;
+color:#111111;
+}
+
+.content-horizontal-pacena .moneda-send-h{
+font-size:18px;
+font-weight:700;
+color:#6b7280;
+}
+
+.content-horizontal-pacena .arrow{
+font-size:28px;
+font-weight:700;
+color:#cc0000;
+}
+
+.content-horizontal-pacena .receive{
+font-size:28px;
+font-weight:900;
+color:#cc0000;
+}
+
+.content-horizontal-pacena .moneda-receive-h{
+font-size:18px;
+font-weight:700;
+color:#6b7280;
+}
+
+.content-horizontal-pacena .comision-center{
+grid-column: 1 / -1;
+text-align:center;
+font-size:12px;
+font-weight:700;
+color:#000000;
+background:#d1d5db;
+padding:4px 14px;
+border-radius:20px;
+border:1px solid #9ca3af;
+margin-top:-2px;
+letter-spacing:0.5px;
+}
+
+/* ======================================== */
+/* ESTILO CHASKYS */
+/* ======================================== */
+.content-horizontal-chaskys{
+padding:14px 16px 8px;
+background:white;
+display:grid;
+grid-template-columns: 1fr auto 1fr;
+align-items:center;
+gap:6px;
+text-align:center;
+}
+
+.content-horizontal-chaskys .col{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.content-horizontal-chaskys .label{
+font-size:12px;
+text-transform:uppercase;
+color:#6b7280;
+font-weight:700;
+letter-spacing:1px;
+margin-bottom:3px;
+}
+
+.content-horizontal-chaskys .valor{
+display:flex;
+align-items:center;
+gap:4px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.content-horizontal-chaskys .send{
+font-size:28px;
+font-weight:900;
+color:#111111;
+}
+
+.content-horizontal-chaskys .moneda-send-h{
+font-size:18px;
+font-weight:700;
+color:#6b7280;
+}
+
+.content-horizontal-chaskys .arrow{
+font-size:28px;
+font-weight:700;
+color:#1a3a6a;
+}
+
+.content-horizontal-chaskys .receive{
+font-size:28px;
+font-weight:900;
+color:#1a3a6a;
+}
+
+.content-horizontal-chaskys .moneda-receive-h{
+font-size:18px;
+font-weight:700;
+color:#6b7280;
+}
+
+.content-horizontal-chaskys .comision-center{
+grid-column: 1 / -1;
+text-align:center;
+font-size:12px;
+font-weight:700;
+color:#000000;
+background:#d1d5db;
+padding:4px 14px;
+border-radius:20px;
+border:1px solid #9ca3af;
+margin-top:-2px;
+letter-spacing:0.5px;
+}
+
+/* BARRA DE OPERACIÓN CHASKYS */
+.currency-chaskys{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 12px;
+font-size:15px;
+font-weight:800;
+letter-spacing:0.5px;
+}
+
+.currency-chaskys .operacion-text{
+color:white;
+}
+
+.currency-chaskys .tc-chaskys-bar{
+color:#ffffff !important;
+font-size:14px;
+font-weight:700;
+background:rgba(255,255,255,0.15);
+padding:2px 12px;
+border-radius:4px;
 }
 
 .footer{
@@ -524,6 +731,25 @@ gap:4px;
 font-size:16px;
 font-weight:800;
 color:#111827;
+}
+
+/* FOOTER CHASKYS - VIGENCIA PERSONALIZADA */
+.footer-chaskys{
+padding:8px 16px 10px;
+display:flex;
+justify-content:center;
+border-top:2px solid #1a3a6a;
+color:#6b7280;
+font-weight:600;
+font-size:9px;
+background:white;
+text-align:center;
+letter-spacing:0.3px;
+text-transform:uppercase;
+}
+
+.footer-chaskys span{
+color:#555555;
 }
 
 /* ==================== */
@@ -555,6 +781,96 @@ color:#111827;
 .chacaltaya .currency{ background:#D6E6A1; color:#111111; }
 .chacaltaya .arrow{ color:#D6E6A1; }
 .chacaltaya .receive{ color:#D6E6A1; }
+
+/* ===== PACEÑA ===== */
+.pacena .header{ 
+    background: linear-gradient(135deg, #8B0000, #4a0000);
+    border-bottom: 3px solid #ff4444;
+}
+.pacena #tituloEmpresa{ 
+    color: #ffdddd;
+    font-size: 17px;
+    letter-spacing: 1px;
+    font-weight: 900;
+}
+.pacena #subtituloEmpresa{ 
+    display: none;
+}
+.pacena .fecha-text{ color: #ffcccc; }
+.pacena .currency{ 
+    background: linear-gradient(135deg, #cc0000, #880000);
+    color: white;
+    font-weight: 800;
+}
+.pacena .content-horizontal-pacena .arrow{ 
+    color: #ff4444;
+    font-weight: 900;
+}
+.pacena .content-horizontal-pacena .receive{ 
+    color: #cc0000;
+}
+.pacena .content-horizontal-pacena .send{ 
+    color: #222222;
+}
+.pacena .content-horizontal-pacena .tc-row .tc-value{
+    color: #000000 !important;
+}
+.pacena .content-horizontal-pacena .tc-row .tc-label{
+    color: #999999 !important;
+}
+.pacena .content-horizontal-pacena .comision-center{
+    color: #000000;
+    background: #d1d5db;
+    border-color: #9ca3af;
+}
+.pacena .footer{ 
+    border-top-color: #cc0000;
+}
+.pacena .footer #tcVista{ 
+    display: none !important;
+}
+
+/* ===== CHASKYS ===== */
+.chaskys .header{ 
+    background: linear-gradient(135deg, #0a2a5a, #062040);
+    border-bottom: 3px solid #3a7adf;
+}
+.chaskys #tituloEmpresa{ 
+    color: #cce0ff;
+    font-size: 17px;
+    letter-spacing: 1px;
+    font-weight: 900;
+}
+.chaskys #subtituloEmpresa{ 
+    display: none;
+}
+.chaskys .fecha-text{ color: #aaccff; }
+.chaskys .currency-chaskys{ 
+    background: linear-gradient(135deg, #1a3a6a, #0a2a4a);
+    color: white;
+    font-weight: 800;
+}
+.chaskys .content-horizontal-chaskys .arrow{ 
+    color: #3a7adf;
+    font-weight: 900;
+}
+.chaskys .content-horizontal-chaskys .receive{ 
+    color: #1a3a6a;
+}
+.chaskys .content-horizontal-chaskys .send{ 
+    color: #222222;
+}
+.chaskys .content-horizontal-chaskys .comision-center{
+    color: #000000;
+    background: #d1d5db;
+    border-color: #9ca3af;
+}
+.chaskys .footer-chaskys{ 
+    border-top-color: #1a3a6a;
+}
+.chaskys .footer{ 
+    display: none !important;
+}
 
 /* DONSOL */
 .donsol .header{
@@ -733,13 +1049,21 @@ display:none !important;
     .content-horizontal .send,
     .content-horizontal-donsol .send,
     .content-horizontal .receive,
-    .content-horizontal-donsol .receive{
+    .content-horizontal-donsol .receive,
+    .content-horizontal-pacena .send,
+    .content-horizontal-pacena .receive,
+    .content-horizontal-chaskys .send,
+    .content-horizontal-chaskys .receive{
         font-size:22px;
     }
     .content-horizontal .moneda-send-h,
     .content-horizontal-donsol .moneda-send-h,
     .content-horizontal .moneda-receive-h,
-    .content-horizontal-donsol .moneda-receive-h{
+    .content-horizontal-donsol .moneda-receive-h,
+    .content-horizontal-pacena .moneda-send-h,
+    .content-horizontal-pacena .moneda-receive-h,
+    .content-horizontal-chaskys .moneda-send-h,
+    .content-horizontal-chaskys .moneda-receive-h{
         font-size:14px;
     }
     #tituloEmpresa{
@@ -748,15 +1072,24 @@ display:none !important;
     .donsol #tituloEmpresa{
         font-size:17px;
     }
+    .pacena #tituloEmpresa,
+    .chaskys #tituloEmpresa{
+        font-size:15px !important;
+    }
     .fecha-text{
         font-size:13px;
     }
     .tc-header{
         font-size:13px;
     }
-    .currency{
+    .currency,
+    .currency-chaskys{
         font-size:13px;
         padding:8px 6px;
+    }
+    .currency-chaskys .tc-chaskys-bar{
+        font-size:12px;
+        padding:2px 8px;
     }
     .footer{
         font-size:11px;
@@ -764,6 +1097,21 @@ display:none !important;
     }
     .footer #tcVista{
         font-size:14px;
+    }
+    .footer-chaskys{
+        font-size:8px !important;
+        padding:6px 12px 8px;
+    }
+    .content-horizontal-pacena .comision-center,
+    .content-horizontal-chaskys .comision-center{
+        font-size:10px;
+        padding:3px 10px;
+    }
+    .content-horizontal-pacena .tc-row .tc-value{
+        font-size:22px;
+    }
+    .content-horizontal-pacena .tc-row .tc-label{
+        font-size:9px;
     }
 }
 
@@ -786,12 +1134,16 @@ display:none !important;
         grid-template-columns: 1fr;
     }
     .content-horizontal,
-    .content-horizontal-donsol{
+    .content-horizontal-donsol,
+    .content-horizontal-pacena,
+    .content-horizontal-chaskys{
         grid-template-columns: 1fr;
         gap:6px;
     }
     .content-horizontal .arrow,
-    .content-horizontal-donsol .arrow{
+    .content-horizontal-donsol .arrow,
+    .content-horizontal-pacena .arrow,
+    .content-horizontal-chaskys .arrow{
         transform: rotate(90deg);
     }
     .buttons{
@@ -814,6 +1166,8 @@ display:none !important;
             <option value="kollita">KOLLITA</option>
             <option value="lunita">LUNITA</option>
             <option value="chacaltaya">CHACALTAYA</option>
+            <option value="pacena">PACEÑA</option>
+            <option value="chaskys">CHASKYS</option>
             <option value="donsol">DONSOL</option>
         </select>
     </div>
@@ -848,6 +1202,10 @@ display:none !important;
         <div class="field">
             <label>AJUSTE -</label>
             <input type="number" id="ajusteMenos" value="0.03" step="0.01">
+        </div>
+        <div class="field" style="grid-column: span 2;">
+            <label>COMISIÓN PACEÑA / CHASKYS (%)</label>
+            <input type="number" id="comision" value="3" step="0.1" min="0" max="100">
         </div>
     </div>
 </div>
@@ -888,8 +1246,15 @@ CAMBIOS KOLLITA EXPRESS
 
 </div>
 
+<!-- BARRA DE OPERACIÓN - Normal -->
 <div id="barraOperacion" class="currency">
 SOLES → BOLIVIANOS
+</div>
+
+<!-- BARRA DE OPERACIÓN CHASKYS -->
+<div id="barraOperacionChaskys" class="currency-chaskys" style="display:none;">
+    <span class="operacion-text">SOLES → BOLIVIANOS</span>
+    <span class="tc-chaskys-bar" id="tcChaskysBar">T/C 2.76</span>
 </div>
 
 <!-- CONTENIDO VERTICAL (KOLLITA Y LUNITA) -->
@@ -959,12 +1324,70 @@ SOLES → BOLIVIANOS
 
 </div>
 
-<div class="footer">
+<!-- CONTENIDO PACEÑA -->
+<div id="contenidoPacena" class="content-horizontal-pacena" style="display:none;">
 
-<span id="tcVista">T/C 0.00</span>
+<div class="tc-row">
+    <span class="tc-value" id="tcPacena">2.92</span>
+    <span class="tc-label">TIPO DE CAMBIO</span>
+</div>
 
-<span>⏱ VIGENCIA 15 min</span>
+<div class="col">
+    <div class="label" id="labelDepositaP">Deposita</div>
+    <div class="valor">
+        <span id="enviaVistaP" class="send">0.00</span>
+        <span id="monedaSendP" class="moneda-send-h">BS</span>
+    </div>
+</div>
 
+<div class="arrow" id="flechaPacena">→</div>
+
+<div class="col">
+    <div class="label" id="labelRecibeP">Recibe</div>
+    <div class="valor">
+        <span id="recibeVistaP" class="receive">0.00</span>
+        <span id="monedaRecibeP" class="moneda-receive-h">SOLES</span>
+    </div>
+</div>
+
+<div class="comision-center" id="comisionCenterPacena">COMISIÓN 3%</div>
+
+</div>
+
+<!-- CONTENIDO CHASKYS -->
+<div id="contenidoChaskys" class="content-horizontal-chaskys" style="display:none;">
+
+<div class="col">
+    <div class="label" id="labelDepositaC">Deposita</div>
+    <div class="valor">
+        <span id="enviaVistaC" class="send">0.00</span>
+        <span id="monedaSendC" class="moneda-send-h">BS</span>
+    </div>
+</div>
+
+<div class="arrow" id="flechaChaskys">→</div>
+
+<div class="col">
+    <div class="label" id="labelRecibeC">Recibe</div>
+    <div class="valor">
+        <span id="recibeVistaC" class="receive">0.00</span>
+        <span id="monedaRecibeC" class="moneda-receive-h">SOLES</span>
+    </div>
+</div>
+
+<div class="comision-center" id="comisionCenterChaskys">COMISIÓN 0.00 BS (3%)</div>
+
+</div>
+
+<!-- FOOTER NORMAL -->
+<div class="footer" id="footerNormal">
+    <span id="tcVista">T/C 0.00</span>
+    <span>⏱ VIGENCIA 15 min</span>
+</div>
+
+<!-- FOOTER CHASKYS - Personalizado -->
+<div class="footer-chaskys" id="footerChaskys" style="display:none;">
+    <span>ESTA COTIZACION TIENE VIGENCIA DE 15 MIN.</span>
 </div>
 
 </div>
@@ -980,6 +1403,7 @@ const tcSolesBs = document.getElementById("tcSolesBs");
 
 const ajusteMas = document.getElementById("ajusteMas");
 const ajusteMenos = document.getElementById("ajusteMenos");
+const comision = document.getElementById("comision");
 
 const depositar = document.getElementById("depositar");
 const recibe = document.getElementById("recibe");
@@ -990,6 +1414,8 @@ const tituloEmpresa = document.getElementById("tituloEmpresa");
 const subtituloEmpresa = document.getElementById("subtituloEmpresa");
 
 const barraOperacion = document.getElementById("barraOperacion");
+const barraOperacionChaskys = document.getElementById("barraOperacionChaskys");
+const tcChaskysBar = document.getElementById("tcChaskysBar");
 
 const enviaVista = document.getElementById("enviaVista");
 const recibeVistaVertical = document.getElementById("recibeVistaVertical");
@@ -997,10 +1423,19 @@ const enviaVistaH = document.getElementById("enviaVistaH");
 const recibeVistaH = document.getElementById("recibeVistaH");
 const enviaVistaD = document.getElementById("enviaVistaD");
 const recibeVistaD = document.getElementById("recibeVistaD");
+const enviaVistaP = document.getElementById("enviaVistaP");
+const recibeVistaP = document.getElementById("recibeVistaP");
+const enviaVistaC = document.getElementById("enviaVistaC");
+const recibeVistaC = document.getElementById("recibeVistaC");
 const tcVista = document.getElementById("tcVista");
 const refTc = document.getElementById("refTc");
 const tcHeader = document.getElementById("tcHeader");
 const fechaText = document.getElementById("fechaText");
+const comisionCenterPacena = document.getElementById("comisionCenterPacena");
+const comisionCenterChaskys = document.getElementById("comisionCenterChaskys");
+const tcPacena = document.getElementById("tcPacena");
+const footerNormal = document.getElementById("footerNormal");
+const footerChaskys = document.getElementById("footerChaskys");
 
 // Monedas verticales
 const monedaSendVertical = document.getElementById("monedaSendVertical");
@@ -1014,19 +1449,35 @@ const monedaRecibeH = document.getElementById("monedaRecibeH");
 const monedaSendD = document.getElementById("monedaSendD");
 const monedaRecibeD = document.getElementById("monedaRecibeD");
 
+// Monedas horizontales PACEÑA
+const monedaSendP = document.getElementById("monedaSendP");
+const monedaRecibeP = document.getElementById("monedaRecibeP");
+
+// Monedas horizontales CHASKYS
+const monedaSendC = document.getElementById("monedaSendC");
+const monedaRecibeC = document.getElementById("monedaRecibeC");
+
 const labelDepositaVertical = document.getElementById("labelDepositaVertical");
 const labelRecibeVertical = document.getElementById("labelRecibeVertical");
 const labelDepositaH = document.getElementById("labelDepositaH");
 const labelRecibeH = document.getElementById("labelRecibeH");
 const labelDepositaD = document.getElementById("labelDepositaD");
 const labelRecibeD = document.getElementById("labelRecibeD");
+const labelDepositaP = document.getElementById("labelDepositaP");
+const labelRecibeP = document.getElementById("labelRecibeP");
+const labelDepositaC = document.getElementById("labelDepositaC");
+const labelRecibeC = document.getElementById("labelRecibeC");
 
 const contenidoVertical = document.getElementById("contenidoVertical");
 const contenidoHorizontal = document.getElementById("contenidoHorizontal");
 const contenidoHorizontalDonsol = document.getElementById("contenidoHorizontalDonsol");
+const contenidoPacena = document.getElementById("contenidoPacena");
+const contenidoChaskys = document.getElementById("contenidoChaskys");
 const flechaVertical = document.getElementById("flechaVertical");
 const flechaHorizontal = document.getElementById("flechaHorizontal");
 const flechaHorizontalD = document.getElementById("flechaHorizontalD");
+const flechaPacena = document.getElementById("flechaPacena");
+const flechaChaskys = document.getElementById("flechaChaskys");
 
 const monedaDeposita = document.getElementById("monedaDeposita");
 const monedaRecibe = document.getElementById("monedaRecibe");
@@ -1060,6 +1511,19 @@ function actualizarMonedas(){
         monedaSendD.textContent = "BS";
         monedaRecibeD.textContent = "SOLES";
         
+        // Monedas horizontales PACEÑA
+        monedaSendP.textContent = "BS";
+        monedaRecibeP.textContent = "SOLES";
+        
+        // Monedas horizontales CHASKYS
+        monedaSendC.textContent = "BS";
+        monedaRecibeC.textContent = "SOLES";
+        
+        // Barra CHASKYS
+        if(tcChaskysBar) {
+            tcChaskysBar.textContent = "T/C " + formato(getTcMostrado());
+        }
+        
     } else {
         // SOLES → BS
         monedaDeposita.textContent = "(SOLES)";
@@ -1076,15 +1540,67 @@ function actualizarMonedas(){
         // Monedas horizontales DONSOL
         monedaSendD.textContent = "SOLES";
         monedaRecibeD.textContent = "BS";
+        
+        // Monedas horizontales PACEÑA
+        monedaSendP.textContent = "SOLES";
+        monedaRecibeP.textContent = "BS";
+        
+        // Monedas horizontales CHASKYS
+        monedaSendC.textContent = "SOLES";
+        monedaRecibeC.textContent = "BS";
+        
+        // Barra CHASKYS
+        if(tcChaskysBar) {
+            tcChaskysBar.textContent = "T/C " + formato(getTcMostrado());
+        }
     }
 }
 
-// Obtener el T/C que se muestra en la imagen (con ajuste)
+// Obtener el T/C que se muestra en la imagen
+// Para Paceña y Chaskys: usa el TC directo del campo sin ajustes
+// Para otras empresas: aplica los ajustes
 function getTcMostrado(){
+    let tc = 0;
     if(operacion.value === "bs_soles"){
-        return parseFloat(tcBsSoles.value||0) + parseFloat(ajusteMas.value||0);
+        tc = parseFloat(tcBsSoles.value||0);
     } else {
-        return parseFloat(tcSolesBs.value||0) - parseFloat(ajusteMenos.value||0);
+        tc = parseFloat(tcSolesBs.value||0);
+    }
+    
+    // Paceña y Chaskys: NO aplican ajustes, usan el TC tal cual
+    if(empresa.value === "pacena" || empresa.value === "chaskys"){
+        return tc;
+    }
+    
+    // Otras empresas: aplican ajustes
+    let aj = 0;
+    if(operacion.value === "bs_soles"){
+        aj = parseFloat(ajusteMas.value||0);
+        return tc + aj;
+    } else {
+        aj = parseFloat(ajusteMenos.value||0);
+        return tc - aj;
+    }
+}
+
+// Obtener la comisión para Paceña y Chaskys
+function getComision(){
+    return parseFloat(comision.value||0) / 100;
+}
+
+// Obtener el valor de la comisión en bolivianos
+function getValorComisionBs(){
+    let dep = parseFloat(depositar.value || 0);
+    let tcMostrado = getTcMostrado();
+    let comisionVal = getComision();
+    
+    if(operacion.value === "bs_soles"){
+        // BS → SOLES: comisión en Bs = (deposita / (tc * (1 + comision))) * comision * tc
+        let recibeCalc = dep / (tcMostrado * (1 + comisionVal));
+        return recibeCalc * comisionVal * tcMostrado;
+    } else {
+        // SOLES → BS: comisión en Bs = deposita * tc * comision
+        return dep * tcMostrado * comisionVal;
     }
 }
 
@@ -1112,7 +1628,7 @@ const meses = [
 "SEP","OCT","NOV","DIC"
 ];
 
-const fechaStr = fecha.getDate() + " " +
+const fechaStr = String(fecha.getDate()).padStart(2, '0') + " " +
 meses[fecha.getMonth()] + " " +
 fecha.getFullYear();
 
@@ -1134,9 +1650,15 @@ subtituloEmpresa.innerHTML="";
 contenidoVertical.style.display = "block";
 contenidoHorizontal.style.display = "none";
 contenidoHorizontalDonsol.style.display = "none";
+contenidoPacena.style.display = "none";
+contenidoChaskys.style.display = "none";
+barraOperacion.style.display = "block";
+barraOperacionChaskys.style.display = "none";
 flechaVertical.textContent = "↓";
 tcHeader.style.display = "none";
 tcVista.style.display = "block";
+footerNormal.style.display = "flex";
+footerChaskys.style.display = "none";
 
 }else if(empresa.value==="lunita"){
 
@@ -1151,9 +1673,15 @@ subtituloEmpresa.innerHTML=
 contenidoVertical.style.display = "block";
 contenidoHorizontal.style.display = "none";
 contenidoHorizontalDonsol.style.display = "none";
+contenidoPacena.style.display = "none";
+contenidoChaskys.style.display = "none";
+barraOperacion.style.display = "block";
+barraOperacionChaskys.style.display = "none";
 flechaVertical.textContent = "↓";
 tcHeader.style.display = "none";
 tcVista.style.display = "block";
+footerNormal.style.display = "flex";
+footerChaskys.style.display = "none";
 
 }else if(empresa.value==="chacaltaya"){
 
@@ -1168,9 +1696,59 @@ subtituloEmpresa.innerHTML=
 contenidoVertical.style.display = "none";
 contenidoHorizontal.style.display = "grid";
 contenidoHorizontalDonsol.style.display = "none";
+contenidoPacena.style.display = "none";
+contenidoChaskys.style.display = "none";
+barraOperacion.style.display = "block";
+barraOperacionChaskys.style.display = "none";
 flechaHorizontal.textContent = "→";
 tcHeader.style.display = "none";
 tcVista.style.display = "block";
+footerNormal.style.display = "flex";
+footerChaskys.style.display = "none";
+
+}else if(empresa.value==="pacena"){
+
+tarjeta.className="card pacena";
+
+tituloEmpresa.innerHTML=
+"TRANSPORTADORA LA PACEÑA";
+
+subtituloEmpresa.innerHTML="";
+
+contenidoVertical.style.display = "none";
+contenidoHorizontal.style.display = "none";
+contenidoHorizontalDonsol.style.display = "none";
+contenidoPacena.style.display = "grid";
+contenidoChaskys.style.display = "none";
+barraOperacion.style.display = "block";
+barraOperacionChaskys.style.display = "none";
+flechaPacena.textContent = "→";
+tcHeader.style.display = "none";
+tcVista.style.display = "none";
+footerNormal.style.display = "flex";
+footerChaskys.style.display = "none";
+
+}else if(empresa.value==="chaskys"){
+
+tarjeta.className="card chaskys";
+
+tituloEmpresa.innerHTML=
+"CHASKY GIROS";
+
+subtituloEmpresa.innerHTML="";
+
+contenidoVertical.style.display = "none";
+contenidoHorizontal.style.display = "none";
+contenidoHorizontalDonsol.style.display = "none";
+contenidoPacena.style.display = "none";
+contenidoChaskys.style.display = "grid";
+barraOperacion.style.display = "none";
+barraOperacionChaskys.style.display = "flex";
+flechaChaskys.textContent = "→";
+tcHeader.style.display = "none";
+tcVista.style.display = "none";
+footerNormal.style.display = "none";
+footerChaskys.style.display = "flex";
 
 }else if(empresa.value==="donsol"){
 
@@ -1184,9 +1762,15 @@ subtituloEmpresa.innerHTML="";
 contenidoVertical.style.display = "none";
 contenidoHorizontal.style.display = "none";
 contenidoHorizontalDonsol.style.display = "grid";
+contenidoPacena.style.display = "none";
+contenidoChaskys.style.display = "none";
+barraOperacion.style.display = "block";
+barraOperacionChaskys.style.display = "none";
 flechaHorizontalD.textContent = "→";
 tcHeader.style.display = "block";
 tcVista.style.display = "none";
+footerNormal.style.display = "flex";
+footerChaskys.style.display = "none";
 
 }
 
@@ -1203,21 +1787,34 @@ recibe.value || 0
 );
 
 let tcMostrado = getTcMostrado();
+let comisionVal = 0;
+let comisionPorcentaje = 0;
+
+// Paceña y Chaskys tienen comisión
+if(empresa.value === "pacena" || empresa.value === "chaskys"){
+    comisionVal = getComision();
+    comisionPorcentaje = parseFloat(comision.value||0);
+}
 
 if(operacion.value==="bs_soles"){
 
-barraOperacion.innerHTML=
+barraOperacion.innerHTML =
 "BOLIVIANOS → SOLES";
+
+if(tcChaskysBar) {
+    let opText = document.querySelector('.currency-chaskys .operacion-text');
+    if(opText) opText.textContent = "BOLIVIANOS → SOLES";
+}
 
 if(ultimoCampo==="depositar"){
 
-rec = dep / tcMostrado;
+    rec = dep / (tcMostrado * (1 + comisionVal));
 
 recibe.value = rec ? formato(rec) : "";
 
 }else{
 
-dep = rec * tcMostrado;
+    dep = rec * tcMostrado * (1 + comisionVal);
 
 depositar.value = dep ? formato(dep) : "";
 
@@ -1225,18 +1822,23 @@ depositar.value = dep ? formato(dep) : "";
 
 }else{
 
-barraOperacion.innerHTML=
+barraOperacion.innerHTML =
 "SOLES → BOLIVIANOS";
+
+if(tcChaskysBar) {
+    let opText = document.querySelector('.currency-chaskys .operacion-text');
+    if(opText) opText.textContent = "SOLES → BOLIVIANOS";
+}
 
 if(ultimoCampo==="depositar"){
 
-rec = dep * tcMostrado;
+    rec = dep * tcMostrado * (1 - comisionVal);
 
 recibe.value = rec ? formato(rec) : "";
 
 }else{
 
-dep = rec / tcMostrado;
+    dep = rec / (tcMostrado * (1 - comisionVal));
 
 depositar.value = dep ? formato(dep) : "";
 
@@ -1265,9 +1867,54 @@ depositar.value || "0.00";
 recibeVistaD.innerHTML =
 recibe.value || "0.00";
 
-// Actualizar T/C en el footer (para todas excepto DONSOL)
-tcVista.innerHTML =
-"T/C " + formato(tcMostrado);
+// Actualizar vista horizontal PACEÑA
+enviaVistaP.innerHTML =
+depositar.value || "0.00";
+
+recibeVistaP.innerHTML =
+recibe.value || "0.00";
+
+// Actualizar vista horizontal CHASKYS
+enviaVistaC.innerHTML =
+depositar.value || "0.00";
+
+recibeVistaC.innerHTML =
+recibe.value || "0.00";
+
+// Actualizar TC de Paceña
+if(tcPacena) tcPacena.textContent = formato(tcMostrado);
+
+// Actualizar TC de Chaskys en la barra
+if(tcChaskysBar) tcChaskysBar.textContent = "T/C " + formato(tcMostrado);
+
+// Calcular valor de comisión en BS para Chaskys
+let comisionBs = 0;
+if(empresa.value === "chaskys" && dep > 0){
+    comisionBs = getValorComisionBs();
+}
+
+// Actualizar comisión en el centro (Paceña y Chaskys)
+if(comisionPorcentaje > 0){
+    if(comisionCenterPacena) {
+        comisionCenterPacena.textContent = "COMISIÓN " + comisionPorcentaje + "%";
+        comisionCenterPacena.style.display = "block";
+    }
+    if(comisionCenterChaskys) {
+        comisionCenterChaskys.textContent = "COMISIÓN " + formato(comisionBs) + " BS (" + comisionPorcentaje + "%)";
+        comisionCenterChaskys.style.display = "block";
+    }
+} else {
+    if(comisionCenterPacena) comisionCenterPacena.style.display = "none";
+    if(comisionCenterChaskys) comisionCenterChaskys.style.display = "none";
+}
+
+// Actualizar T/C en el footer (para todas excepto DONSOL, PACEÑA y CHASKYS)
+if(empresa.value !== "donsol" && empresa.value !== "pacena" && empresa.value !== "chaskys"){
+    tcVista.innerHTML = "T/C " + formato(tcMostrado);
+    tcVista.style.display = "block";
+} else {
+    tcVista.style.display = "none";
+}
 
 // Actualizar T/C en el panel
 refTc.innerHTML =
@@ -1299,7 +1946,8 @@ operacion,
 tcBsSoles,
 tcSolesBs,
 ajusteMas,
-ajusteMenos
+ajusteMenos,
+comision
 ].forEach(item=>{
 
 item.addEventListener(
@@ -1331,6 +1979,10 @@ enviaVistaH.innerHTML="0.00";
 recibeVistaH.innerHTML="0.00";
 enviaVistaD.innerHTML="0.00";
 recibeVistaD.innerHTML="0.00";
+enviaVistaP.innerHTML="0.00";
+recibeVistaP.innerHTML="0.00";
+enviaVistaC.innerHTML="0.00";
+recibeVistaC.innerHTML="0.00";
 
 });
 
@@ -1393,6 +2045,11 @@ ajusteMenos.value
 );
 
 localStorage.setItem(
+"comision",
+comision.value
+);
+
+localStorage.setItem(
 "operacion",
 operacion.value
 );
@@ -1405,7 +2062,8 @@ operacion,
 tcBsSoles,
 tcSolesBs,
 ajusteMas,
-ajusteMenos
+ajusteMenos,
+comision
 ].forEach(item=>{
 
 item.addEventListener(
@@ -1442,6 +2100,10 @@ ajusteMenos.value =
 localStorage.getItem("ajusteMenos")
 || "0.03";
 
+comision.value =
+localStorage.getItem("comision")
+|| "3";
+
 operacion.value =
 localStorage.getItem("operacion")
 || "soles_bs";
@@ -1457,6 +2119,21 @@ empresa.addEventListener(
 "change",
 actualizarEmpresa
 );
+
+// Guardar TC automáticamente cuando cambian
+function guardarTcAutomatically(){
+    localStorage.setItem("tcBsSoles", tcBsSoles.value);
+    localStorage.setItem("tcSolesBs", tcSolesBs.value);
+    localStorage.setItem("ajusteMas", ajusteMas.value);
+    localStorage.setItem("ajusteMenos", ajusteMenos.value);
+    localStorage.setItem("comision", comision.value);
+}
+
+tcBsSoles.addEventListener("input", guardarTcAutomatically);
+tcSolesBs.addEventListener("input", guardarTcAutomatically);
+ajusteMas.addEventListener("input", guardarTcAutomatically);
+ajusteMenos.addEventListener("input", guardarTcAutomatically);
+comision.addEventListener("input", guardarTcAutomatically);
 
 </script>
 
